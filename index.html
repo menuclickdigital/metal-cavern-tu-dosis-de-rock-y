@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Metal Cavern | Tu Dosis de Rock y Metal</title>
+    <style>
+        /* Estilos generales */
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #0d0d0d;
+            color: #f2f2f2;
+            font-family: 'Courier New', Courier, monospace;
+        }
+
+        /* Encabezado */
+        header {
+            background-color: #000;
+            padding: 40px 20px;
+            text-align: center;
+            border-bottom: 3px solid #8b0000; /* Rojo oscuro */
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin: 0;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            color: #ff3333;
+            text-shadow: 2px 2px 5px rgba(255, 0, 0, 0.5);
+        }
+
+        p.subtitle {
+            font-size: 1.2rem;
+            color: #999;
+            margin-top: 10px;
+        }
+
+        /* Contenedor principal */
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .intro {
+            text-align: center;
+            font-size: 1.1rem;
+            line-height: 1.6;
+            margin-bottom: 50px;
+        }
+
+        /* Galería de imágenes */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+
+        .gallery-item {
+            background-color: #1a1a1a;
+            border: 1px solid #333;
+            border-radius: 5px;
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 15px rgba(255, 51, 51, 0.6);
+            border-color: #ff3333;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .gallery-item .caption {
+            padding: 15px;
+            text-align: center;
+            font-weight: bold;
+            font-size: 0.9rem;
+            color: #ccc;
+        }
+
+        /* Pie de página */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #000;
+            border-top: 1px solid #333;
+            font-size: 0.8rem;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>s8guillum</h1>
+        <p class="subtitle">Solo el ruido más pesado sobre la faz de la tierra</p>
+    </header>
+
+    <div class="container">
+        <div class="intro">
+            <p>Bienvenido a la caverna. Aquí celebramos la energía pura, los riffs distorsionados y los blast beats que te rompen el cuello. Explora la intensidad del escenario con algunas capturas reales en vivo.</p>
+        </div>
+
+        <!-- Galería de fotos reales -->
+        <div class="gallery">
+            <div class="gallery-item">
+                <img src="https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcTYUwrb8isR1_wLaPrwzo9wpRu87EzaxAqYviUDuw7uodjpnbCSX7y-JuEUnK39Sp_2C6x0FvCqrd2NnR8" alt="Guitarrista eléctrico en vivo">
+                <div class="caption">Riffs al límite en el escenario</div>
+            </div>
+            
+            <div class="gallery-item">
+                <img src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcR4U-ZDVKQndkwOfvWjzhCpolzycoj9DlysVaCqK8IZ4bbTaY5P7OBkYVvyFrmk45V3IRnxFJwwoJ09B-o" alt="Baterista de heavy metal">
+                <div class="caption">Furia en los pedales y platillos</div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcQ7lejZRxlnUJqB5oxo-G-GXWUD5ZM1NsKB0sw_uNS0xHcuqbvPItg79tddVCfJ-Pl6AKsrTKg6mFrov4Y" alt="Multitud en concierto de metal">
+                <div class="caption">La energía inigualable del Mosh Pit</div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Metal Cavern. Sube el volumen y no mires atrás.</p>
+    </footer>
+
+</body>
+</html>
